@@ -1,7 +1,7 @@
 displayName: Synapside Guard Bouncer
 type: middleware
 import: github.com/getSynapside/guard-bouncer
-summary: "High-performance fail-open traffic telemetry and L7 blocking bouncer for Traefik/Coolify."
+summary: "Zero-dependency Traefik v3 & Coolify L7 WAF bouncer in Go. Lock-free in-memory blocking, absolute fail-open, and 5s telemetry aggregation."
 testData:
   backendURL: "http://127.0.0.1:8080"
   apiKey: "tg_live_test_placeholder"
