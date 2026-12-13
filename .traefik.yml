@@ -1,0 +1,12 @@
+displayName: Synapside Guard Bouncer
+type: middleware
+import: github.com/getSynapside/guard-bouncer
+summary: "High-performance fail-open traffic telemetry and L7 blocking bouncer for Traefik/Coolify."
+testData:
+  backendURL: "http://127.0.0.1:8080"
+  apiKey: "tg_live_test_placeholder"
+  agentID: "coolify-vps-01"
+  syncInterval: "5s"
+  flushInterval: "5s"
+  trustedIPs:
+    - "127.0.0.1/32"
